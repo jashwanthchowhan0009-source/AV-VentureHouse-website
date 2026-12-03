@@ -260,9 +260,9 @@ async function startPayment(bookingId) {
       key: order.key_id, amount: order.amount, currency: order.currency, order_id: order.order_id,
       name: 'The Founder Mafia',
       description: `TFM Community membership · ${bookingId}`,
-      image: new URL('img/icon-192.png', location.href).href,
+      image: new URL('/img/tfm-logo.png', location.href).href,
       prefill: order.prefill, notes: { booking_id: bookingId, source: 'A&V Venture House · Pitch It' },
-      theme: { color: '#192c3a' },
+      theme: { color: '#93032e' },
       retry: { enabled: true },
       hidden: { contact: true, email: true }, readonly: { contact: true, email: true },
       config: {
@@ -314,7 +314,7 @@ function showTicket(t) {
     <p><b>Your membership is confirmed.</b> Screenshot this pass — show it at the door.</p>
     <article class="e-ticket" aria-label="Your membership pass">
       <div class="e-ticket-main">
-        <header><span class="mk"><img src="img/av-mark.png" alt=""></span><div><b>The Founder Mafia</b><span>Admit one founder</span></div></header>
+        <header><span class="mk"><img src="/img/tfm-logo.png" alt=""></span><div><b>The Founder Mafia</b><span>Admit one founder</span></div></header>
         <p class="ev">${esc(d.event)}</p>
         <p class="nm">${esc(d.name)}</p>
         <dl>
@@ -345,30 +345,29 @@ async function saveTicket(d) {
   try { await document.fonts.ready; } catch {}
   const W = 1080, H = 1600, c = document.createElement('canvas'); c.width = W; c.height = H;
   const g = c.getContext('2d');
-  g.fillStyle = '#192c3a'; g.fillRect(0, 0, W, H);
+  const bg = g.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#93032e'); bg.addColorStop(1, '#5c0117'); g.fillStyle = bg; g.fillRect(0, 0, W, H);
   const x = 70, y = 110, w = W - 140, h = H - 220;
-  g.fillStyle = '#f7f0e4'; g.beginPath(); g.roundRect(x, y, w, h, 36); g.fill();
+  g.fillStyle = '#f5ebd0'; g.beginPath(); g.roundRect(x, y, w, h, 36); g.fill();
   const rows = [['MEMBERSHIP ID', d.id], ['PAID', d.price], ['DATE', d.date], ['VENUE', d.venue]];
   if (d.paymentId) rows.push(['PAYMENT ID', d.paymentId]);
   rows.push(['ISSUED', d.issued]);
   const py = y + 500 + rows.length * 98 + 20;
-  g.fillStyle = '#192c3a'; [[x, py], [x + w, py]].forEach(([cx, cy]) => { g.beginPath(); g.arc(cx, cy, 34, 0, Math.PI * 2); g.fill(); });
-  g.strokeStyle = 'rgba(25,44,58,.35)'; g.setLineDash([16, 14]); g.lineWidth = 4; g.beginPath(); g.moveTo(x + 50, py); g.lineTo(x + w - 50, py); g.stroke(); g.setLineDash([]);
-  const logo = await new Promise((res) => { const i = new Image(); i.onload = () => res(i); i.onerror = () => res(null); i.src = 'img/av-mark.png'; });
-  g.fillStyle = '#192c3a'; g.beginPath(); g.roundRect(x + 60, y + 60, 120, 120, 28); g.fill();
-  if (logo) g.drawImage(logo, x + 60 + 38, y + 60 + 14, 44, 92);
+  g.fillStyle = '#7f011f'; [[x, py], [x + w, py]].forEach(([cx, cy]) => { g.beginPath(); g.arc(cx, cy, 34, 0, Math.PI * 2); g.fill(); });
+  g.strokeStyle = 'rgba(21,21,21,.35)'; g.setLineDash([16, 14]); g.lineWidth = 4; g.beginPath(); g.moveTo(x + 50, py); g.lineTo(x + w - 50, py); g.stroke(); g.setLineDash([]);
+  const logo = await new Promise((res) => { const i = new Image(); i.onload = () => res(i); i.onerror = () => res(null); i.src = '/img/tfm-logo.png'; });
+  if (logo) { g.save(); g.beginPath(); g.roundRect(x + 60, y + 60, 123, 120, 24); g.clip(); g.drawImage(logo, x + 60, y + 60, 123, 120); g.restore(); }
   const T = (text, tx, ty, font, color, align = 'left') => { g.font = font; g.fillStyle = color; g.textAlign = align; g.fillText(text, tx, ty); };
-  T('THE FOUNDER MAFIA', x + 210, y + 118, '400 54px Anton, sans-serif', '#192c3a');
-  T('ADMIT ONE FOUNDER · VIA A&V VENTURE HOUSE', x + 210, y + 162, '700 22px Outfit, sans-serif', '#e48f25');
+  T('THE FOUNDER MAFIA', x + 210, y + 118, '400 54px Anton, sans-serif', '#93032e');
+  T('ADMIT ONE FOUNDER · VIA A&V VENTURE HOUSE', x + 210, y + 162, '700 22px Outfit, sans-serif', '#151515');
   T(d.event.toUpperCase(), x + 60, y + 290, '700 28px Outfit, sans-serif', '#5d6b77');
   let size = 100; g.font = `400 ${size}px Anton, sans-serif`;
   while (g.measureText(d.name.toUpperCase()).width > w - 120 && size > 48) { size -= 4; g.font = `400 ${size}px Anton, sans-serif`; }
-  T(d.name.toUpperCase(), x + 60, y + 400, `400 ${size}px Anton, sans-serif`, '#192c3a');
-  rows.forEach(([k, v], i) => { const ry = y + 500 + i * 98; T(k, x + 60, ry, '700 22px Outfit, sans-serif', 'rgba(25,44,58,.55)'); T(v, x + 60, ry + 44, '700 36px Outfit, sans-serif', '#192c3a'); });
-  g.save(); g.translate(x + w - 220, y + 560); g.rotate(-0.2); g.strokeStyle = '#e48f25'; g.lineWidth = 7; g.beginPath(); g.roundRect(-170, -56, 340, 112, 16); g.stroke();
-  T('CONFIRMED', 0, 22, '400 62px Anton, sans-serif', '#e48f25', 'center'); g.restore();
-  T('Show this pass at the door.', W / 2, py + 100, '600 36px Outfit, sans-serif', '#192c3a', 'center');
-  T('thefoundermafia.com', W / 2, py + 160, '700 28px Outfit, sans-serif', '#e48f25', 'center');
+  T(d.name.toUpperCase(), x + 60, y + 400, `400 ${size}px Anton, sans-serif`, '#93032e');
+  rows.forEach(([k, v], i) => { const ry = y + 500 + i * 98; T(k, x + 60, ry, '700 22px Outfit, sans-serif', 'rgba(21,21,21,.55)'); T(v, x + 60, ry + 44, '700 36px Outfit, sans-serif', '#151515'); });
+  g.save(); g.translate(x + w - 220, y + 560); g.rotate(-0.2); g.strokeStyle = '#93032e'; g.lineWidth = 7; g.beginPath(); g.roundRect(-170, -56, 340, 112, 16); g.stroke();
+  T('CONFIRMED', 0, 22, '400 62px Anton, sans-serif', '#93032e', 'center'); g.restore();
+  T('Show this pass at the door.', W / 2, py + 100, '600 36px Outfit, sans-serif', '#151515', 'center');
+  T('thefoundermafia.com', W / 2, py + 160, '700 28px Outfit, sans-serif', '#93032e', 'center');
   c.toBlob((blob) => {
     if (!blob) return;
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `TFM-pass-${d.id}.png`;

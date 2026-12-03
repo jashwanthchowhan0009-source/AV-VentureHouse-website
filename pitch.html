@@ -22,7 +22,7 @@
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <link rel="preload" href="/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/outfit-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/site.css?v=1">
+  <link rel="stylesheet" href="/css/site.css?v=2">
   <script>
     document.documentElement.classList.add('js');
     // failsafe: never leave the intro or hidden content up if a script fails
@@ -105,14 +105,18 @@
       </div>
     </section>
 
-    <section class="mem on-navy" id="join" aria-labelledby="joinTitle">
+    <section class="mem tfm-theme" id="join" aria-labelledby="joinTitle">
+      <div class="tfm-strip" aria-hidden="true"><div class="marquee"><ul><li>The Founder Mafia</li><li>Join the family</li><li>Ideathon</li><li>₹1,00,000 prize</li><li>The Founder Mafia</li><li>Join the family</li><li>Ideathon</li><li>₹1,00,000 prize</li></ul><ul><li>The Founder Mafia</li><li>Join the family</li><li>Ideathon</li><li>₹1,00,000 prize</li><li>The Founder Mafia</li><li>Join the family</li><li>Ideathon</li><li>₹1,00,000 prize</li></ul></div></div>
+      <div class="wrap mem-top rv">
+        <img class="tfm-word" src="/img/tfm-wordmark.png" alt="Phanindra Aarav presents The Founder Mafia — TFM Podcasting" width="1863" height="495" loading="lazy">
+      </div>
       <div class="wrap mem-grid">
         <div>
           <p class="mem-flag rv"><span class="dot" aria-hidden="true"></span>Now open · Ideathon registration</p>
-          <h2 class="h2 split" id="joinTitle">Join the <span class="o">TFM</span> community.</h2>
+          <h2 class="h2 split" id="joinTitle">Join the <span class="t">TFM</span> community.</h2>
           <p class="lede rv">Become a member of The Founder Mafia for a one-time ₹<span data-price>999</span> — and you’re registered for the Ideathon. No separate form.</p>
           <article class="ideathon rv" style="--d:2" aria-labelledby="ideaTitle">
-            <p class="by">TFM Podcasting × A&amp;V Venture House present</p>
+            <p class="by"><img src="/img/tfm-logo.png" alt="" width="679" height="662"><span>TFM Podcasting × A&amp;V Venture House present</span></p>
             <h3 id="ideaTitle">Ideathon</h3>
             <p class="kind">An entrepreneurship &amp; startup ideathon</p>
             <p class="flow" aria-label="Ideas, build, pitch, scale"><span>Ideas</span><span>Build</span><span>Pitch</span><span>Scale</span></p>
@@ -123,7 +127,7 @@
 
         <div class="form-card rv" id="bookingCard" style="--d:1">
           <div class="form-head">
-            <div><p class="label">Membership + Ideathon</p><h3>Your membership</h3></div>
+            <div class="mem-head"><img src="/img/tfm-logo.png" alt="TFM" width="679" height="662"><div><p class="label">Membership + Ideathon</p><h3>Your membership</h3></div></div>
             <ol class="book-steps" aria-label="Three steps"><li class="is-now">Register</li><li>Pay</li><li>Confirmed</li></ol>
           </div>
           <form id="bookForm" class="fgrid" novalidate>
@@ -133,7 +137,7 @@
             <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" required maxlength="120"></label>
             <label class="field span-2"><span>Startup name <em>(optional)</em></span><input name="startup" autocomplete="organization" maxlength="120"></label>
             <label class="hp" aria-hidden="true"><span>Website</span><input name="website" tabindex="-1" autocomplete="off"></label>
-            <div class="form-foot span-2"><button class="btn orange" type="submit">Register · ₹<span data-price>999</span> <span class="arr" aria-hidden="true">→</span></button><p class="form-status" role="status" aria-live="polite"></p></div>
+            <div class="form-foot span-2"><button class="btn tfmb" type="submit">Register · ₹<span data-price>999</span> <span class="arr" aria-hidden="true">→</span></button><p class="form-status" role="status" aria-live="polite"></p></div>
             <p class="fine span-2">Your place is held the moment you register. Then pay ₹999 with Razorpay — your UPI app on a phone, or the UPI QR on a computer. Your membership pass appears right here.</p>
           </form>
           <div class="booked" hidden>
@@ -151,7 +155,7 @@
       </div>
 
       <div class="wrap" style="margin-top:clamp(80px,10vw,130px)">
-        <p class="label rv" style="color:var(--orange)">FAQs</p>
+        <p class="label rv">FAQs</p>
         <h2 class="h2 split">Before you join.</h2>
         <div class="faq rv">
           <details><summary>Do I have to join TFM to pitch?<i>+</i></summary><p>No. Your pitch deck goes to A&amp;V Venture House on its own. The TFM membership is separate — it’s for the community and the Ideathon.</p></details>
@@ -194,6 +198,7 @@
           <a href="/pitch">Send your deck</a>
           <a href="/pitch#join">Join TFM · ₹999</a>
           <a href="https://thefoundermafia.com" target="_blank" rel="noopener">The Founder Mafia ↗</a>
+          <a class="foot-tfm" href="https://thefoundermafia.com" target="_blank" rel="noopener" aria-label="The Founder Mafia"><img src="/img/tfm-logo.png" alt="" width="679" height="662" loading="lazy"><span><small>Our family</small><b>TFM Podcasting</b></span></a>
         </div>
         <div class="col">
           <h4>Reach us</h4>
@@ -210,7 +215,7 @@
       </div>
     </div>
   </footer>
-  <script type="module" src="/js/site.js?v=1"></script>
-  <script type="module" src="/js/forms.js?v=1"></script>
+  <script type="module" src="/js/site.js?v=2"></script>
+  <script type="module" src="/js/forms.js?v=2"></script>
 </body>
 </html>

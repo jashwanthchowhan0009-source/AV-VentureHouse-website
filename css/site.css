@@ -22,6 +22,10 @@
   --cream: #f7f0e4;
   --paper: #fffaf1;
   --ink: #0f1b25;
+  --tfm: #93032e;
+  --tfm-wine: #7f011f;
+  --tfm-night: #151515;
+  --tfm-sand: #f5ebd0;
   --muted: #5d6b77;
   --line: rgba(25, 44, 58, .14);
   --display: 'Anton', 'Impact', 'Arial Narrow', sans-serif;
@@ -649,3 +653,84 @@ a.info-card:hover { transform: translateY(-4px) rotate(-.8deg); box-shadow: inse
 .deck:hover .s3 { transform: rotate(12deg) translate(90px, 70px); }
 @media (max-width: 1180px) { .ph-art { display: none; } }
 @media (max-width: 900px) { .ph-art { display: none; } }
+
+/* ── The Founder Mafia (TFM) branding: Burgundy #93032E · Wine #7F011F · Night #151515 · Sand #F5EBD0 ── */
+.tfm-theme { background: radial-gradient(120% 90% at 85% 0%, var(--tfm) 0%, var(--tfm-wine) 55%, #5c0117 100%); color: var(--tfm-sand); }
+.tfm-theme .label { color: var(--tfm-sand); }
+.tfm-theme .t { color: var(--tfm-night); text-shadow: 0 2px 0 rgba(245, 235, 208, .08); }
+.tfm-word { width: min(100%, 560px); border-radius: 14px; margin: 6px 0 18px; box-shadow: 0 18px 40px rgba(0, 0, 0, .28), inset 0 0 0 1px rgba(245, 235, 208, .1); }
+.btn.tfmb { --bg: var(--tfm-night); --fg: var(--tfm-sand); }
+.btn.tfmb::before { background: var(--tfm-sand); }
+.btn.tfmb:hover { color: var(--tfm); }
+.btn.tfmb .arr { background: var(--tfm); color: var(--tfm-sand); }
+.btn.tfmb:hover .arr { background: var(--tfm); color: var(--tfm-sand); }
+.tfm-theme .btn.ghost { color: var(--tfm-sand); }
+.tfm-theme .btn.ghost:hover { color: var(--tfm); }
+.chip { display: inline-block; padding: 8px 14px; border-radius: 99px; font-weight: 700; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; background: rgba(245, 235, 208, .12); color: var(--tfm-sand); box-shadow: inset 0 0 0 1.5px rgba(245, 235, 208, .35); }
+
+/* home card */
+.tfm-card.tfm-theme { box-shadow: 0 34px 70px rgba(127, 1, 31, .28); }
+.tfm-card.tfm-theme .lede { color: var(--tfm-sand); }
+.tfm-card .prize { background: var(--tfm-night); color: var(--tfm-sand); position: relative; padding-top: 64px; }
+.tfm-card .prize .label { color: var(--tfm-sand); opacity: .8; }
+.tfm-card .prize b { color: var(--tfm-sand); }
+.tfm-card .prize li::before { color: var(--tfm); }
+.prize-logo { position: absolute; top: -34px; right: 24px; width: 92px; border-radius: 16px; transform: rotate(-8deg); box-shadow: 0 16px 30px rgba(0, 0, 0, .35); }
+
+/* Pitch It → join section */
+.mem.tfm-theme { padding-top: 0; }
+.tfm-strip { background: var(--tfm-night); color: var(--tfm-sand); padding: 14px 0; overflow: hidden; margin-bottom: clamp(60px, 8vw, 100px); }
+.tfm-strip .marquee { animation-duration: 40s; }
+.tfm-strip li { font-size: clamp(22px, 2.6vw, 34px); }
+.tfm-strip li::after { background: var(--tfm); mask: none; -webkit-mask: none; border-radius: 50%; width: .32em; height: .32em; }
+.mem-top { margin-bottom: 18px; }
+.mem-top .tfm-word { width: min(100%, 720px); margin: 0; }
+.tfm-theme .mem-flag { background: rgba(21, 21, 21, .35); color: var(--tfm-sand); }
+.tfm-theme .mem-flag .dot { background: var(--tfm-sand); box-shadow: 0 0 0 0 rgba(245, 235, 208, .7); }
+.tfm-theme .lede { opacity: .92; }
+.tfm-theme .ideathon { background: var(--tfm-sand); color: var(--tfm-wine); box-shadow: 0 26px 50px rgba(0, 0, 0, .35); }
+.tfm-theme .ideathon .by { display: flex; align-items: center; gap: 10px; color: var(--tfm-night); }
+.tfm-theme .ideathon .by img { width: 38px; border-radius: 8px; }
+.tfm-theme .ideathon h3 { color: var(--tfm); }
+.tfm-theme .ideathon .kind { color: var(--tfm-night); }
+.tfm-theme .ideathon .flow span { background: var(--tfm); color: var(--tfm-sand); }
+.tfm-theme .ideathon .prize { border-color: rgba(127, 1, 31, .35); color: var(--tfm-night); }
+.tfm-theme .ideathon .prize b { color: var(--tfm); }
+.tfm-theme .ideathon ul { color: var(--tfm-night); }
+.tfm-theme .form-card { background: var(--tfm-sand); color: var(--tfm-night); box-shadow: 0 30px 70px rgba(0, 0, 0, .3); }
+.tfm-theme .form-card .label { color: var(--tfm); }
+.tfm-theme .form-card h3 { color: var(--tfm-wine); }
+.mem-head { display: flex; align-items: center; gap: 14px; }
+.mem-head img { width: 64px; border-radius: 14px; flex: none; box-shadow: 0 10px 20px rgba(127, 1, 31, .3); }
+.tfm-theme .field input, .tfm-theme .field select, .tfm-theme .field textarea { border-color: rgba(127, 1, 31, .22); color: var(--tfm-night); }
+.tfm-theme .field input:focus { border-color: var(--tfm); box-shadow: 0 0 0 4px rgba(147, 3, 46, .18); }
+.tfm-theme .fine { color: rgba(21, 21, 21, .65); }
+.tfm-theme .book-steps li { background: rgba(127, 1, 31, .08); color: rgba(21, 21, 21, .6); }
+.tfm-theme .book-steps li.is-now { background: var(--tfm); color: var(--tfm-sand); }
+.tfm-theme .book-steps li.is-done { background: var(--tfm-night); color: var(--tfm-sand); }
+.tfm-theme .booked h3 { color: var(--tfm-wine); }
+.tfm-theme .booked code, .tfm-theme .booked-steps li { background: rgba(127, 1, 31, .07); }
+.tfm-theme .booked-steps span { color: rgba(21, 21, 21, .65); }
+.tfm-theme .booked-steps li.is-now::before { border-color: var(--tfm); background: radial-gradient(var(--tfm) 45%, transparent 50%); }
+.tfm-theme .booked-steps li.is-done::before { border-color: var(--tfm-night); background-color: var(--tfm-night); }
+.tfm-theme .btn.orange { --bg: var(--tfm); --fg: var(--tfm-sand); }
+.tfm-theme .btn.orange::before { background: var(--tfm-night); }
+.tfm-theme .btn.orange:hover { color: var(--tfm-sand); }
+.tfm-theme .btn.orange .arr { background: var(--tfm-sand); color: var(--tfm); }
+.tfm-theme .e-ticket { background: #fff8ea; box-shadow: inset 0 0 0 1.5px rgba(127, 1, 31, .2); }
+.tfm-theme .e-ticket header .mk { background: none; width: 46px; height: 46px; }
+.tfm-theme .e-ticket header .mk img { width: 46px; border-radius: 10px; }
+.tfm-theme .e-ticket header b, .tfm-theme .e-ticket .nm { color: var(--tfm); }
+.tfm-theme .e-ticket header span { color: var(--tfm-wine); }
+.tfm-theme .e-ticket .stamp { border-color: var(--tfm); color: var(--tfm); }
+.tfm-theme .e-ticket-stub { background: var(--tfm-wine); color: var(--tfm-sand); }
+.tfm-theme .faq { border-color: var(--tfm-sand); }
+.tfm-theme .faq details { border-color: rgba(245, 235, 208, .2); }
+.tfm-theme .faq summary i { background: var(--tfm-sand); color: var(--tfm); }
+
+/* footer sister brand */
+.foot-tfm { display: flex !important; align-items: center; gap: 12px; margin-top: 14px; padding: 10px 14px 10px 10px !important; border-radius: 16px; background: var(--tfm); opacity: 1 !important; width: fit-content; }
+.foot-tfm:hover { transform: translateY(-3px) !important; color: var(--tfm-sand) !important; }
+.foot-tfm img { width: 42px; border-radius: 8px; }
+.foot-tfm small { display: block; font-size: 10px; letter-spacing: .26em; text-transform: uppercase; opacity: .8; }
+.foot-tfm b { font-size: 14px; color: var(--tfm-sand); }
