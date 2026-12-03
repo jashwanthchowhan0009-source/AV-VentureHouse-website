@@ -97,7 +97,7 @@ $$('.scrub').forEach((el) => {
   walk(el, false);
   const paint = () => {
     const r = el.getBoundingClientRect();
-    const p = Math.min(1, Math.max(0, (innerHeight * 0.85 - r.top) / (r.height + innerHeight * 0.35)));
+    const p = Math.min(1, Math.max(0, (innerHeight * 0.9 - r.top) / (r.height * 0.55 + innerHeight * 0.3)));
     const lit = Math.round(p * words.length);
     words.forEach((w, i) => w.classList.toggle('lit', i < lit));
   };
