@@ -274,10 +274,8 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 @keyframes cue { 0% { transform: scaleY(0); } 50% { transform: scaleY(1); } 100% { transform: scaleY(1); opacity: 0; } }
 
 /* ── Scrub tagline ── */
-.tagline { min-height: 100svh; display: grid; align-items: center; padding: clamp(110px, 16vh, 200px) 0; }
-.scrub { font-family: var(--display); text-transform: uppercase; font-weight: 400; font-size: clamp(30px, 3.75vw, 64px); line-height: 1.04; margin: 0; }
-.scrub .ln { display: block; }
-.scrub .ln + .ln { margin-top: .45em; }
+.tagline { padding: clamp(90px, 14vw, 200px) 0 clamp(60px, 8vw, 120px); }
+.scrub { font-family: var(--display); text-transform: uppercase; font-weight: 400; font-size: clamp(36px, 5.6vw, 86px); line-height: 1.02; margin: 0; }
 .scrub .sw { opacity: .14; transition: opacity .25s; }
 .scrub .sw.lit { opacity: 1; }
 .scrub .sw.hl.lit { color: var(--orange); }
