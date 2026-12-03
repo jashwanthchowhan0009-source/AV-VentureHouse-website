@@ -1,0 +1,9 @@
+{
+  "name": "av-venturehouse-website",
+  "private": true,
+  "type": "module",
+  "description": "A&V Venture House website — static pages + one serverless route for pitch-deck uploads",
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  }
+}

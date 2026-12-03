@@ -1,0 +1,44 @@
+// ─────────────────────────────────────────────────────────────
+//  A&V Venture House — edit this file to update contact details and links.
+//  Empty values are hidden on the site (or show "Sharing soon").
+// ─────────────────────────────────────────────────────────────
+
+export const contact = {
+  email: '',     // e.g. 'hello@avventurehouse.com'
+  phone: '',     // e.g. '+91 98765 43210'
+  whatsapp: '',  // e.g. 'https://wa.me/919876543210'
+  address: '',   // e.g. 'Plot 12, Jubilee Hills, Hyderabad, Telangana 500033'
+  hours: 'Mon – Sat · 10 AM – 7 PM IST',
+};
+
+export const socials = {
+  instagram: '',
+  linkedin: '',
+  youtube: '',
+  x: '',
+};
+
+export const company = 'A&V Venture House Pvt. Ltd.';
+export const tfmUrl = 'https://thefoundermafia.com';
+
+// Pitches, contact messages and TFM memberships all land in the same Google Sheet as
+// thefoundermafia.com (backend: TFMpodcasting/backend/apps-script.gs).
+// Pitches go to the "Guest pitches" tab with stage "A&V · Pitch It"; contact messages with stage "A&V · Contact".
+// Memberships go to "Seat bookings" and are paid with Razorpay through the same backend.
+export const sheet = {
+  endpoint: 'https://script.google.com/macros/s/AKfycbygL9iljUvXrUfY-F9o8Pf0MDRqX66mnPdTqQgSqCdcSrW7AZUYcLc_uE56tBk_RbpaAw/exec',
+};
+
+// TFM Community membership + Ideathon (same as thefoundermafia.com/enter)
+export const membership = {
+  price: 999,
+  event: 'TFM Community membership + Ideathon',
+  date: 'To be announced',
+  venue: 'To be announced',
+};
+
+// Pitch decks are uploaded to Vercel Blob through /api/upload, then the link is saved with the pitch.
+export const deck = {
+  maxMB: 25,
+  types: ['.pdf', '.ppt', '.pptx', '.key'],
+};
