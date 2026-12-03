@@ -147,7 +147,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
   box-shadow: 0 8px 24px rgba(15, 27, 37, .12), inset 0 0 0 1px var(--line);
 }
 .nav a {
-  display: inline-flex; align-items: center; gap: 9px; padding: 6px 15px 6px 6px; border-radius: 99px;
+  display: inline-flex; align-items: center; gap: 9px; padding: 11px 18px; border-radius: 99px;
   font-weight: 600; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--navy);
   transition: background .3s, color .3s;
 }
