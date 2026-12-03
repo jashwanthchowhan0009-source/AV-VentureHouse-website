@@ -275,7 +275,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 
 /* ── Scrub tagline ── */
 .tagline { min-height: 100svh; display: grid; align-items: center; padding: clamp(110px, 16vh, 200px) 0; }
-.scrub { font-family: var(--display); text-transform: uppercase; font-weight: 400; font-size: clamp(30px, 4.1vw, 70px); line-height: 1.04; margin: 0; }
+.scrub { font-family: var(--display); text-transform: uppercase; font-weight: 400; font-size: clamp(30px, 3.75vw, 64px); line-height: 1.04; margin: 0; }
 .scrub .ln { display: block; }
 .scrub .ln + .ln { margin-top: .45em; }
 .scrub .sw { opacity: .14; transition: opacity .25s; }
