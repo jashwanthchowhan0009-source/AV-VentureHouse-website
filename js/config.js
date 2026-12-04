@@ -5,9 +5,9 @@
 
 export const contact = {
   email: '',     // e.g. 'hello@avventurehouse.com'
-  phone: '',     // e.g. '+91 98765 43210'
+  phone: '+91 96666 06975',
   whatsapp: '',  // e.g. 'https://wa.me/919876543210'
-  address: '',   // e.g. 'Plot 12, Jubilee Hills, Hyderabad, Telangana 500033'
+  address: '825 Premier Colony Ground, Lodha Signet 1, Kalyan, Thane, Maharashtra, India – 421204',
   hours: 'Mon – Sat · 10 AM – 7 PM IST',
 };
 
