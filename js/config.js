@@ -23,7 +23,7 @@ export const tfmUrl = 'https://thefoundermafia.com';
 
 // Pitches, contact messages and TFM memberships all land in the same Google Sheet as
 // thefoundermafia.com (backend: TFMpodcasting/backend/apps-script.gs).
-// Pitches go to the "Guest pitches" tab with stage "A&V · Pitch It"; contact messages with stage "A&V · Contact".
+// Pitches go to the "Guest pitches" tab with stage "A&V · Pitch Us"; contact messages with stage "A&V · Contact".
 // Memberships go to "Seat bookings" and are paid with Razorpay through the same backend.
 export const sheet = {
   endpoint: 'https://script.google.com/macros/s/AKfycbygL9iljUvXrUfY-F9o8Pf0MDRqX66mnPdTqQgSqCdcSrW7AZUYcLc_uE56tBk_RbpaAw/exec',

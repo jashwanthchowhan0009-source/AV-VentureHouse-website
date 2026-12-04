@@ -1,4 +1,4 @@
-// A&V Venture House — Pitch It (deck upload), Contact, and TFM Community membership (₹999 via Razorpay)
+// A&V Venture House — Pitch Us (deck upload), Contact, and TFM Community membership (₹999 via Razorpay)
 import { sheet, membership, deck } from './config.js';
 import { esc } from './site.js';
 
@@ -47,7 +47,7 @@ function remember(key, form, fields) {
   return (d) => { try { localStorage.setItem(key, JSON.stringify(Object.fromEntries(fields.map((k) => [k, d[k] || ''])))); } catch {} };
 }
 
-/* ───────────────────────── Pitch It: name, email, startup, deck ───────────────────────── */
+/* ───────────────────────── Pitch Us: name, email, startup, deck ───────────────────────── */
 const pitchForm = $('#pitchForm');
 if (pitchForm) {
   const status = $('.form-status', pitchForm);
@@ -97,8 +97,8 @@ if (pitchForm) {
       });
       say(status, 'Deck uploaded. Saving your pitch…');
       const r = await sendToSheet({
-        type: 'pitch', name: d.name, email: d.email, company: d.startup, stage: 'A&V · Pitch It',
-        story: `Pitch deck: ${blob.url}\nFile: ${file.name} (${human(file.size)})\nSent from A&V Venture House → Pitch It`,
+        type: 'pitch', name: d.name, email: d.email, company: d.startup, stage: 'A&V · Pitch Us',
+        story: `Pitch deck: ${blob.url}\nFile: ${file.name} (${human(file.size)})\nSent from A&V Venture House → Pitch Us`,
         page: location.pathname,
       });
       if (!r.ok) throw new Error(r.error || 'Could not save your pitch.');
@@ -261,7 +261,7 @@ async function startPayment(bookingId) {
       name: 'The Founder Mafia',
       description: `TFM Community membership · ${bookingId}`,
       image: new URL('/img/tfm-logo.png', location.href).href,
-      prefill: order.prefill, notes: { booking_id: bookingId, source: 'A&V Venture House · Pitch It' },
+      prefill: order.prefill, notes: { booking_id: bookingId, source: 'A&V Venture House · Pitch Us' },
       theme: { color: '#93032e' },
       retry: { enabled: true },
       hidden: { contact: true, email: true }, readonly: { contact: true, email: true },

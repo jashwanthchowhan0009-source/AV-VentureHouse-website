@@ -119,7 +119,7 @@ if (floats.length && fine && !reduce) {
   tick();
 }
 
-/* ── The pull cord: pull it down far enough and it takes you to Pitch It ── */
+/* ── The pull cord: pull it down far enough and it takes you to Pitch Us ── */
 $$('.pull').forEach((pull) => {
   const tag = $('.tag', pull);
   const base = parseFloat(getComputedStyle(pull).getPropertyValue('--len')) || 150;
