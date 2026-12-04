@@ -39,6 +39,8 @@ export const membership = {
 
 // Pitch decks are uploaded to Vercel Blob through /api/upload, then the link is saved with the pitch.
 export const deck = {
+  // Upload route lives on the Vercel deployment, so the site can be hosted anywhere (Vercel, Hostinger…)
+  uploadApi: 'https://av-venture.vercel.app/api/upload',
   maxMB: 25,
   types: ['.pdf', '.ppt', '.pptx', '.key'],
 };

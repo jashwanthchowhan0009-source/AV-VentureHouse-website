@@ -91,7 +91,7 @@ if (pitchForm) {
       const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) || 'startup';
       const blob = await upload(`decks/${slug(d.startup)}-${slug(d.name)}.${ext}`, file, {
         access: 'public',
-        handleUploadUrl: '/api/upload',
+        handleUploadUrl: deck.uploadApi || '/api/upload',
         clientPayload: JSON.stringify({ startup: d.startup, email: d.email }),
         onUploadProgress: ({ percentage }) => { $('i', bar).style.width = `${percentage}%`; },
       });

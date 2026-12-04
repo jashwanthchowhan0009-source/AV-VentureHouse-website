@@ -146,11 +146,11 @@ $$('.pull').forEach((pull) => {
     };
     step();
     pull.classList.remove('ready');
-    if (go) setTimeout(() => { location.href = pull.dataset.href || 'pitch.html'; }, 380);
+    if (go) setTimeout(() => { location.href = pull.dataset.href || '/pitch.html'; }, 380);
   };
   tag.addEventListener('pointerup', release);
   tag.addEventListener('pointercancel', release);
-  tag.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); location.href = pull.dataset.href || 'pitch.html'; } });
+  tag.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); location.href = pull.dataset.href || '/pitch.html'; } });
 });
 
 /* ── Card rail: drag to scroll + arrows ── */
