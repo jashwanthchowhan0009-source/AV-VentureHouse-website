@@ -749,3 +749,18 @@ a.info-card:hover { transform: translateY(-4px) rotate(-.8deg); box-shadow: inse
 .member h3 { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: 32px; line-height: 1; margin: 18px 0 4px; }
 .member .role { margin: 0; font-weight: 600; font-size: 12px; letter-spacing: .28em; text-transform: uppercase; color: var(--orange-3); }
 .member .bio { margin: 10px 0 0; color: var(--muted); font-size: 15.5px; }
+
+/* ── New A&V logo (gold lockup, always on dark) and TFM mark, Dec 2026 ── */
+.brand { padding: 10px 20px; border-radius: 20px; }
+.brand img { width: auto; height: 50px; }
+.brand:hover img { transform: none; }
+.foot-logo img { width: 190px; height: auto; }
+.preloader .pl-mark { width: 150px; height: auto; animation-name: plFade; }
+@keyframes plFade { from { opacity: 0; transform: translateY(12px); } }
+.collage .c2 .tile img { width: 72%; }
+.collage .c2:hover .tile img { transform: scale(1.05); }
+.tfm-lock { display: flex; align-items: center; gap: clamp(14px, 2vw, 26px); margin: 6px 0 20px; color: #f5ebd0; }
+.tfm-lock img { width: clamp(120px, 14vw, 210px); height: auto; }
+.tfm-lock span { padding-left: clamp(14px, 2vw, 26px); border-left: 2px solid rgba(245, 235, 208, .4); font-family: var(--display); font-size: clamp(26px, 3.4vw, 50px); line-height: 1.04; text-transform: uppercase; }
+.mem-top .tfm-lock { margin: 0; }
+@media (max-width: 640px) { .brand { padding: 8px 14px; border-radius: 16px; } .brand img { height: 42px; } }
