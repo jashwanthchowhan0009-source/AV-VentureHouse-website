@@ -260,7 +260,7 @@ async function startPayment(bookingId) {
       key: order.key_id, amount: order.amount, currency: order.currency, order_id: order.order_id,
       name: 'The Founder Mafia',
       description: `TFM Community membership · ${bookingId}`,
-      image: new URL('/img/tfm-badge.png', location.href).href,
+      image: new URL('/img/tfm-badge-red.png', location.href).href,
       prefill: order.prefill, notes: { booking_id: bookingId, source: 'A&V Venture House · Pitch Us' },
       theme: { color: '#93032e' },
       retry: { enabled: true },
@@ -314,7 +314,7 @@ function showTicket(t) {
     <p><b>Your membership is confirmed.</b> Screenshot this pass — show it at the door.</p>
     <article class="e-ticket" aria-label="Your membership pass">
       <div class="e-ticket-main">
-        <header><span class="mk"><img src="/img/tfm-badge.png" alt=""></span><div><b>The Founder Mafia</b><span>Admit one founder</span></div></header>
+        <header><span class="mk"><img src="/img/tfm-badge-red.png" alt=""></span><div><b>The Founder Mafia</b><span>Admit one founder</span></div></header>
         <p class="ev">${esc(d.event)}</p>
         <p class="nm">${esc(d.name)}</p>
         <dl>
@@ -354,7 +354,7 @@ async function saveTicket(d) {
   const py = y + 500 + rows.length * 98 + 20;
   g.fillStyle = '#7f011f'; [[x, py], [x + w, py]].forEach(([cx, cy]) => { g.beginPath(); g.arc(cx, cy, 34, 0, Math.PI * 2); g.fill(); });
   g.strokeStyle = 'rgba(21,21,21,.35)'; g.setLineDash([16, 14]); g.lineWidth = 4; g.beginPath(); g.moveTo(x + 50, py); g.lineTo(x + w - 50, py); g.stroke(); g.setLineDash([]);
-  const logo = await new Promise((res) => { const i = new Image(); i.onload = () => res(i); i.onerror = () => res(null); i.src = '/img/tfm-badge.png'; });
+  const logo = await new Promise((res) => { const i = new Image(); i.onload = () => res(i); i.onerror = () => res(null); i.src = '/img/tfm-badge-red.png'; });
   if (logo) { g.save(); g.beginPath(); g.roundRect(x + 60, y + 60, 123, 120, 24); g.clip(); g.drawImage(logo, x + 60, y + 60, 123, 120); g.restore(); }
   const T = (text, tx, ty, font, color, align = 'left') => { g.font = font; g.fillStyle = color; g.textAlign = align; g.fillText(text, tx, ty); };
   T('THE FOUNDER MAFIA', x + 210, y + 118, '400 54px Anton, sans-serif', '#93032e');
