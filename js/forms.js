@@ -1,5 +1,5 @@
 // A&V Venture House — Pitch Us (deck upload), Contact, and TFM Community membership (₹999 via Razorpay)
-import { sheet, membership, deck } from './config.js';
+import { sheet, membership, deck } from './config.js?v=9';
 import { esc } from './site.js';
 
 const $ = (s, r = document) => r.querySelector(s);

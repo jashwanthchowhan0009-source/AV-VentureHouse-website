@@ -1,5 +1,5 @@
 // A&V Venture House — shared behaviour for every page
-import { contact, socials, company } from './config.js';
+import { contact, socials, company } from './config.js?v=9';
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];

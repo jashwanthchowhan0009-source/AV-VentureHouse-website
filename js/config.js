@@ -12,10 +12,10 @@ export const contact = {
 };
 
 export const socials = {
-  instagram: '',
-  linkedin: '',
+  instagram: 'https://www.instagram.com/avventurehouse/',
+  linkedin: 'https://www.linkedin.com/company/145560164/',
   youtube: '',
-  x: '',
+  x: 'https://x.com/AVventurehouse',
 };
 
 export const company = 'A&V Venture House Pvt. Ltd.';
